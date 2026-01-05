@@ -1,20 +1,20 @@
-# Build artifacts
-*.o
-*.a
-*.so
-*.x86
 
-# Editor files
-*.swp
-*.swo
-*~
-.vscode/
-.idea/
-
-# OS files
 .DS_Store
-Thumbs.db
-
-# Temp files
-/tmp/
+.idea/
+.vscode/
+*.a
+*.o
+*.so
+*.swo
+*.swp
 *.tmp
+*.x86
+*~
+/tmp/
+# Build artifacts
+# Editor files
+# OS files
+# Temp files
+node_modules
+target
+Thumbs.db
