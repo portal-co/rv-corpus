@@ -278,3 +278,12 @@ When adding new tests:
 ## License
 
 This corpus is provided as part of the rv286 project. See the repository LICENSE file for details.
+
+## Goals
+- [ ] Add project goals
+
+## Progress
+- [ ] Initial setup
+
+---
+*AI assisted*
